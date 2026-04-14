@@ -2,7 +2,7 @@
 
 A portfolio data aggregation, validation, and reporting platform inspired by [Addepar's](https://addepar.com/) architecture. Built for wealth management firms serving high-net-worth families with complex cross-border portfolios.
 
-> **Demo Video:** [Watch the walkthrough](https://youtu.be/VIDEO_ID_HERE)
+> **Demo Video:** [Watch the walkthrough](https://drive.google.com/file/d/1Flh4JsblcmDRnpWbRrHCKoRqu_4IYZpu/view?usp=sharing)
 
 ## Screenshots
 
