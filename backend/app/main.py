@@ -2,7 +2,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.database import Base, engine
-from app.api import entities, portfolio, holdings, transactions, imports, audit, auth
+from app.api import entities, portfolio, holdings, transactions, imports, audit, auth, ai_assistant
 from app.seed.seed_all import run_seed
 
 # Create tables
@@ -30,6 +30,7 @@ app.include_router(holdings.router)
 app.include_router(transactions.router)
 app.include_router(imports.router)
 app.include_router(audit.router)
+app.include_router(ai_assistant.router)
 
 
 @app.on_event("startup")

@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom'
-import { LayoutDashboard, PieChart, ArrowLeftRight, GitBranch, Upload, ClipboardList, Link2 } from 'lucide-react'
+import { LayoutDashboard, PieChart, ArrowLeftRight, GitBranch, Upload, ClipboardList, Link2, Sparkles } from 'lucide-react'
 
 const links = [
   { to: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
@@ -9,6 +9,7 @@ const links = [
   { to: '/imports', label: 'Import Center', icon: Upload },
   { to: '/audit', label: 'Audit Trail', icon: ClipboardList },
   { to: '/integrations', label: 'Integrations', icon: Link2 },
+  { to: '/ai', label: 'AI Assistant', icon: Sparkles },
 ]
 
 export default function Sidebar() {

@@ -8,6 +8,7 @@ import OwnershipExplorer from './pages/OwnershipExplorer'
 import ImportCenter from './pages/ImportCenter'
 import AuditTrail from './pages/AuditTrail'
 import Integrations from './pages/Integrations'
+import AIAssistant from './pages/AIAssistant'
 
 export default function App() {
   return (
@@ -15,7 +16,7 @@ export default function App() {
       <Sidebar />
       <div className="flex-1 flex flex-col overflow-hidden">
         <Header />
-        <main className="flex-1 overflow-y-auto p-6 bg-navy-900">
+        <main className="flex-1 overflow-y-auto p-6 bg-adp-bg">
           <Routes>
             <Route path="/" element={<Navigate to="/dashboard" replace />} />
             <Route path="/dashboard" element={<Dashboard />} />
@@ -25,6 +26,7 @@ export default function App() {
             <Route path="/imports" element={<ImportCenter />} />
             <Route path="/audit" element={<AuditTrail />} />
             <Route path="/integrations" element={<Integrations />} />
+            <Route path="/ai" element={<AIAssistant />} />
           </Routes>
         </main>
       </div>

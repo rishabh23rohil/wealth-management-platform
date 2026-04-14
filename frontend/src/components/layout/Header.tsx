@@ -8,6 +8,7 @@ const titles: Record<string, string> = {
   '/imports': 'Data Import Center',
   '/audit': 'Audit Trail',
   '/integrations': 'Integrations',
+  '/ai': 'AI Assistant',
 }
 
 export default function Header() {
