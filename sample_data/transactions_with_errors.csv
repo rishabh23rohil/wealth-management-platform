@@ -1,0 +1,8 @@
+account_id,investment_ticker,transaction_type,trade_date,settlement_date,units,amount,price_per_unit,currency,custodian_ref,description
+SCHWAB-TRUST-001,AAPL,buy,2024-11-15,2024-11-18,50,11250.00,225.00,USD,TXN-001,Buy 50 AAPL
+NONEXISTENT-ACCT,AAPL,buy,2024-12-01,,50,11250.00,225.00,USD,TXN-005,Bad account ref
+SCHWAB-TRUST-001,AAPL,buy,2027-12-01,,50,11250.00,225.00,USD,TXN-006,Future date
+SCHWAB-TRUST-001,AAPL,buy,2024-11-15,2024-11-10,50,11250.00,225.00,USD,TXN-007,Settlement before trade
+SCHWAB-TRUST-001,,buy,2024-12-01,,50,11250.00,225.00,USD,TXN-008,Missing ticker
+SCHWAB-TRUST-001,AAPL,buy,2024-11-15,2024-11-18,50,11250.00,225.00,BRL,TXN-009,Currency mismatch with USD account
+SCHWAB-TRUST-001,AAPL,buy,2024-11-15,2024-11-18,50,11250.00,225.00,USD,TXN-001,Duplicate of first row

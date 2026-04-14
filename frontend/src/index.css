@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  /* Addepar-inspired light theme */
+  --color-adp-bg: #f7f8fa;
+  --color-adp-surface: #ffffff;
+  --color-adp-sidebar: #1b2135;
+  --color-adp-sidebar-hover: #252d45;
+  --color-adp-sidebar-active: #2f3a56;
+  --color-adp-border: #e1e5eb;
+  --color-adp-border-light: #eef0f4;
+  --color-adp-text: #2c3039;
+  --color-adp-text-secondary: #6b7280;
+  --color-adp-text-muted: #9ca3af;
+  --color-adp-accent: #1a6bca;
+  --color-adp-accent-light: #e8f0fd;
+  --color-adp-header: #ffffff;
+  --color-gain: #0d7a3f;
+  --color-gain-bg: #ecfdf5;
+  --color-loss: #c0290e;
+  --color-loss-bg: #fef2f2;
+  --color-gold: #1a6bca;
+}
+
+body {
+  margin: 0;
+  background: #f7f8fa;
+  color: #2c3039;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 600;
+  color: #2c3039;
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #f7f8fa; }
+::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #9ca3af; }

@@ -1,0 +1,5 @@
+account_id,investment_ticker,transaction_type,trade_date,settlement_date,units,amount,price_per_unit,currency,custodian_ref,description
+SCHWAB-TRUST-001,AAPL,buy,2024-11-15,2024-11-18,50,11250.00,225.00,USD,TXN-001,Buy 50 AAPL
+SCHWAB-TRUST-001,AAPL,dividend,2024-12-01,,50,62.50,,USD,TXN-002,AAPL Q4 Dividend
+SCHWAB-TRUST-001,VTI,buy,2024-12-10,2024-12-13,200,52000.00,260.00,USD,TXN-003,Buy 200 VTI
+SCHWAB-TRUST-001,AAPL,sell,2025-01-20,2025-01-23,20,4700.00,235.00,USD,TXN-004,Sell 20 AAPL - Tax Loss Harvest

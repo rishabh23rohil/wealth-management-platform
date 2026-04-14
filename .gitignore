@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.env
+*.db
+*.sqlite3
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Node
+node_modules/
+
+# Build outputs
+frontend/dist/
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Logs
+*.log
+
+# Screenshot automation scripts
+docs/take_screenshots*.mjs
+
+# Demo video script (private notes)
+docs/demo-video-script.md
+
+# Root-level package files (from playwright install, not the frontend ones)
+/package.json
+/package-lock.json
+playwright.config.*
+
+# SQLite WAL files
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Vite template boilerplate
+frontend/src/assets/hero.png
+frontend/src/assets/react.svg
+frontend/src/assets/vite.svg
+frontend/public/icons.svg
+frontend/eslint.config.js
+frontend/README.md
